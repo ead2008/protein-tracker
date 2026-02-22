@@ -1,0 +1,150 @@
+chicken breast,31
+chicken thigh,26
+turkey breast,29
+beef steak,25
+ground beef,22
+pork chop,26
+bacon,12
+ham,18
+sausages,14
+
+salmon,22
+tuna,25
+cod,18
+tilapia,21
+shrimp,20
+sardines,23
+
+egg,6
+egg whites,11
+scrambled eggs,12
+boiled eggs,12
+omelette,14
+
+milk,8
+whole milk,8
+skim milk,8
+chocolate milk,8
+yogurt,10
+greek yogurt,17
+cottage cheese,14
+cheddar cheese,7
+mozzarella,6
+parmesan,10
+
+protein shake,25
+whey protein scoop,24
+protein bar,20
+
+bread slice,3
+toast,3
+bagel,11
+wrap,6
+pasta,8
+rice,5
+quinoa,8
+oats,6
+cereal,6
+
+peanut butter,8
+almonds,6
+cashews,5
+walnuts,4
+mixed nuts,6
+pumpkin seeds,7
+
+lentils,18
+chickpeas,14
+black beans,15
+kidney beans,13
+baked beans,14
+tofu,10
+tempeh,16
+
+pizza slice,12
+burger patty,20
+cheeseburger,25
+chicken burger,23
+hot dog,10
+fried chicken,21
+chicken nuggets,15
+
+sandwich,15
+ham sandwich,18
+chicken sandwich,22
+tuna sandwich,20
+grilled cheese,13
+
+salad,5
+chicken salad,25
+caesar salad,20
+pasta salad,12
+
+soup,6
+chicken soup,12
+lentil soup,15
+
+chips,2
+fries,4
+crackers,3
+
+apple,0
+banana,1
+orange,1
+berries,1
+
+ice cream,4
+chocolate bar,3
+cake slice,4
+cookies,2
+
+Duck breast, 23
+Lamb chops, 25
+Venison, 30
+Turkey thigh, 26
+Chicken drumstick, 24
+
+Cod fillet, 18
+Trout, 20
+Mackerel, 22
+Crab, 19
+Lobster, 20
+
+Poached eggs, 12
+Egg sandwich, 14
+Egg salad, 13
+
+Skyr, 17
+Ricotta, 11
+Almond milk, 1
+Soy milk, 7
+Kefir, 9
+
+Casein protein scoop, 24
+Greek yogurt parfait, 15
+Jerky (beef/turkey), 25
+Edamame, 11
+
+Seitan, 21
+Green peas, 5
+Spinach, 3
+Broccoli, 3
+
+Barley, 7
+Farro, 8
+Brown rice, 5
+Whole wheat bread, 4
+
+Sunflower seeds, 6
+Chia seeds, 5
+Almond butter, 7
+Tahini, 6
+
+Grilled chicken wrap, 22
+Fish taco, 18
+Steak sandwich, 25
+Meatball sub, 22
+Protein powder one, 30
+Protein yogurt, 20
+Curry, 22
+Spaghetti bolognese, 35
